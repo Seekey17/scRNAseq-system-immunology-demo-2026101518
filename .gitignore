@@ -1,0 +1,40 @@
+# R 历史记录和工作区文件
+.Rhistory
+.RData
+.Rproj.user/
+
+# Mac 系统自动生成文件
+.DS_Store
+Thumbs.db
+
+# 大型测序文件
+*.fastq
+*.fq
+*.bam
+*.sam
+*.cram
+
+# 大型单细胞文件
+*.h5
+*.h5ad
+*.h5seurat
+*.loom
+*.rds
+*.mtx
+*.gz
+*.tar
+*.zip
+
+# Cell Ranger 输出目录
+outs/
+filtered_feature_bc_matrix/
+raw_feature_bc_matrix/
+
+# 大型数据文件夹
+data/raw/
+data/processed/
+results/objects/
+
+# 临时文件
+results/tmp/
+figures/tmp/
